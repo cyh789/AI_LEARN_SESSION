@@ -1,7 +1,7 @@
 # 작업 요약 문서 (2026-03-12, Weather App)
 
 ## 1) 생성한 프로젝트
-- 경로: `C:\Users\drsgg\OneDrive\Desktop\workspace\2026\AI_LEARN_SESSION\weather_app`
+- 경로: `weather_app` (저장소 루트 기준)
 - 목적:
   - 매일 아침 오늘 날씨와 7일 예보를 빠르게 확인하는 웹앱 구현
 - 실행 방식:

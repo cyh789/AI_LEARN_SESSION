@@ -43,6 +43,6 @@ const server = http.createServer((request, response) => {
 });
 
 // 지정한 포트에서 서버를 열고 로컬 접속 주소를 출력한다.
-server.listen(PORT, () => {
+server.listen(PORT, "127.0.0.1", () => {
   console.log(`Server running at http://localhost:${PORT}/`);
 });

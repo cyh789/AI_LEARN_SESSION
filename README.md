@@ -18,12 +18,12 @@ node --version
 
 | 경로 | 내용 |
 | --- | --- |
-| `todo_app/` | 할 일 추가·수정·삭제, 완료 상태, 우선순위·마감일 정렬을 지원하는 브라우저 Todo 앱 |
-| `weather_app/` | 도시 검색과 현재 위치를 이용해 날씨 및 7일 예보를 보여주는 브라우저 앱 |
-| `file_based_app/` | 증권 시장 스냅샷 웹앱의 요구사항과 설계 문서 |
-| `CLI_CHROME_NANOBANANA/` | Gemini API를 이용해 Markdown 요약을 인포그래픽 이미지로 만드는 CLI |
-| `learn/` | 프로젝트별 작업 요약과 학습 기록 |
-| `book-summary-infographic/`, `pepe-pepe-infographic/` | 책 요약 및 인포그래픽 제작을 위한 작업 가이드 |
+| [todo_app/](todo_app/) | 할 일 추가·수정·삭제, 완료 상태, 우선순위·마감일 정렬을 지원하는 브라우저 Todo 앱 |
+| [weather_app/](weather_app/) | 도시 검색과 현재 위치를 이용해 날씨 및 7일 예보를 보여주는 브라우저 앱 |
+| [file_based_app/](file_based_app/) | 증권 시장 스냅샷 웹앱의 요구사항과 설계 문서 |
+| [CLI_CHROME_NANOBANANA/](CLI_CHROME_NANOBANANA/) | Gemini API를 이용해 Markdown 요약을 인포그래픽 이미지로 만드는 CLI |
+| [learn/](learn/) | 프로젝트별 작업 요약과 학습 기록 |
+| [book-summary-infographic/](book-summary-infographic/), [pepe-pepe-infographic/](pepe-pepe-infographic/) | 책 요약 및 인포그래픽 제작을 위한 작업 가이드 |
 
 ## 웹앱 실행
 

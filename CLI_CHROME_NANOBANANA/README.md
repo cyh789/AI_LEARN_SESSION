@@ -12,33 +12,21 @@ GEMINI_API_KEY=your_api_key_here
 
 2. Install Node.js (LTS recommended).
 
-## Run (default)
+## Run from PowerShell
 
-```
-.\.tools\node-v20.20.1-win-x64\node.exe --preserve-symlinks --preserve-symlinks-main scripts\generate-ghibli-infographic.mjs
+From the repository root, change to the CLI directory so the script can find its `.env` file. Pass the path to a summary included in the repository.
+
+```powershell
+cd CLI_CHROME_NANOBANANA
+node scripts/generate-ghibli-infographic.mjs --input files/nietzsche-ui-mal/nietzsche-ui-mal-summary-middle-school.md --output nietzsche-summary.png --style ghibli
 ```
 
-Output:
-- `output\infographic.png`
-
-## Run with custom input/output
-
-```
-.\.tools\node-v20.20.1-win-x64\node.exe --preserve-symlinks --preserve-symlinks-main scripts\generate-ghibli-infographic.mjs ^
-  --input files\some-book-summary.md ^
-  --output output\some-book-infographic.png ^
-  --title "어떤 책 요약" ^
-  --style ghibli ^
-  --model gemini-3-pro-image-preview ^
-  --width 1200 ^
-  --height 800 ^
-  --lang Korean
-```
+This example saves the PNG to `output/nietzsche-ui-mal-summary-middle-school-ghibli/nietzsche-summary.png`. The script also copies the input Markdown to the corresponding folder under `files/`.
 
 ## Options
 
 - `--input`, `-i`: Path to the Markdown summary.
-- `--output`, `-o`: Output PNG path.
+- `--output`, `-o`: Output PNG filename. The script uses the filename portion and chooses the folder from the input name and style.
 - `--title`: Title shown in the infographic.
 - `--style`: Visual style string (e.g., `ghibli`).
 - `--model`: Gemini image model (default: `gemini-3-pro-image-preview`).

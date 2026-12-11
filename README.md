@@ -1,4 +1,4 @@
-# AI_LEARN_SESSION
+# ai-learning-lab
 
 AI 도구를 활용해 만든 학습용 웹앱, 자동화 스크립트, 기획 문서를 모아 둔 저장소입니다. 각 프로젝트는 폴더별로 분리되어 있으며, 필요한 앱만 실행할 수 있습니다.
 
@@ -7,8 +7,8 @@ AI 도구를 활용해 만든 학습용 웹앱, 자동화 스크립트, 기획 �
 저장소를 복제한 뒤 프로젝트 루트에서 각 앱을 실행합니다.
 
 ```bash
-git clone https://github.com/cyh789/AI_LEARN_SESSION.git
-cd AI_LEARN_SESSION
+git clone https://github.com/cyh789/ai-learning-lab.git
+cd ai-learning-lab
 node --version
 ```
 
